@@ -22,11 +22,36 @@
     </header>
 
     <main>
-       <h1>Retro Gaming Consoles</h1>
-        <p>Explore handheld consoles from different decades.</p>
+        <h1>Retro Gaming Consoles</h1>
 
-        <p id="cart-status" role="status"></p>
-        <div id="console-cards"></div>
+        <p>
+            Explore the handheld systems that changed where and how people play.
+            Each console profile covers its maker, debut year and the features that
+            made it stand out.
+        </p>
+
+        <section aria-labelledby="catalogue-title">
+            <h2 id="catalogue-title">Console catalogue</h2>
+            <p>
+                Open a console profile to learn about its hardware and place in
+                handheld gaming history.
+            </p>
+
+            <p id="cart-status" role="status"></p>
+
+            <div id="console-cards">
+                <!-- The console cards retrieved from MySQL will appear here. -->
+            </div>
+        </section>
+
+        <section aria-labelledby="favourites-title">
+            <h2 id="favourites-title">Build your favourites list</h2>
+            <p>
+                Save up to five consoles to your account. Your list gives you a
+                quick way back to the profiles you want to revisit.
+            </p>
+            <p><a href="account.php">Go to your account</a></p>
+        </section>
     </main>
 
     <footer class="py-4 mt-4">

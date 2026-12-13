@@ -23,36 +23,70 @@
 
     <main>
         <h1>Handheld Gaming History</h1>
-        <p>Explore how handheld gaming changed over the decades.</p>
 
-        <section>
-            <h2>Handheld Gaming Timeline</h2>
+        <p>
+            Handheld gaming changed every time developers found a new way to make
+            games more portable, more social or easier to control. Explore the
+            timeline to see what each decade introduced.
+        </p>
+
+        <section aria-labelledby="timeline-title">
+            <h2 id="timeline-title">Handheld gaming timeline</h2>
+            <p>Select a decade to open its story.</p>
 
             <details>
-                <summary>1980s — The Game Boy arrives</summary>
+                <summary>1970s — Electronic games fit in your hand</summary>
                 <p>
-                    Nintendo released the Game Boy in 1989. Its swappable
-                    cartridges let players carry several games and play them
-                    on the same handheld.
+                    Early electronic handhelds were built around a single game.
+                    A device such as Mattel Auto Race used a small display and
+                    simple controls to make a racing game portable.
+                </p>
+            </details>
+
+            <details>
+                <summary>1980s — Players build portable game libraries</summary>
+                <p>
+                    Nintendo's Game &amp; Watch series used LCD screens and built-in
+                    games. The Game Boy arrived in 1989 with swappable cartridges,
+                    so players could carry several games for the same handheld.
+                </p>
+            </details>
+
+            <details>
+                <summary>1990s — Colour screens and trading with friends</summary>
+                <p>
+                    The Game Boy Color brought colour to Nintendo's handheld line.
+                    Games such as Pokémon made connecting systems with a link cable
+                    part of the experience, letting players trade or battle together.
+                </p>
+            </details>
+
+            <details>
+                <summary>2000s — A second screen changes the controls</summary>
+                <p>
+                    The Nintendo DS used two screens, one of them a touchscreen.
+                    Games such as Nintendogs used the stylus as part of play,
+                    alongside the usual buttons.
+                </p>
+            </details>
+
+            <details>
+                <summary>2010s — Handheld and home gaming come together</summary>
+                <p>
+                    The Nintendo Switch let players carry the same console they
+                    used on the TV. Its dock made it possible to move between
+                    handheld and TV play without switching systems.
                 </p>
             </details>
         </section>
-        <details>
-            <summary>1990s — Handheld gaming goes colour</summary>
-            <p>
-                The Game Boy Color gave players a colour screen. Pokémon
-                made trading and battling with friends part of the handheld experience.
-            </p>
-        </details>
 
-        <details>
-            <summary>2000s — The Nintendo DS introduces touch controls</summary>
+        <section aria-labelledby="history-next-title">
+            <h2 id="history-next-title">See the consoles up close</h2>
             <p>
-                The Nintendo DS had two screens, including a touchscreen.
-                Games like Nintendogs let players interact using a stylus.
+                Visit the catalogue to compare the systems and explore their features.
             </p>
-        </details>
-
+            <p><a href="consoles.php">Browse the console catalogue</a></p>
+        </section>
     </main>
 
     <footer class="py-4 mt-4">
