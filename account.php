@@ -150,5 +150,6 @@
     <footer>
         <p>&copy; Gaming Capsule. All rights reserved.</p>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 </html>
