@@ -64,8 +64,12 @@ while ($row = $result->fetch_assoc()) {
             </p>
 
             <button type="button"
-                    data-action="add"
-                    data-id="<?= $id ?>">
+                    data-name="<?= $name ?>"
+                    data-price="<?= (float) $row['price'] ?>"
+                    data-image="<?= $image ?>"
+                    onclick="addToCart(this.dataset.name,
+                                    Number(this.dataset.price),
+                                    this.dataset.image)">
                 Add to Cart
             </button>
 

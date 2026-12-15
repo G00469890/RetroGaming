@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1:3306
--- Generation Time: Dec 15, 2026 at 03:10 PM
+-- Generation Time: Dec 15, 2026 at 03:23 PM
 -- Server version: 8.4.7
 -- PHP Version: 8.3.28
 
@@ -106,11 +106,11 @@ CREATE TABLE IF NOT EXISTS `products` (
 --
 
 INSERT INTO `products` (`id`, `name`, `description`, `category`, `price`, `image_path`) VALUES
-(1, 'Pixel-art T-shirt', 'A retro-inspired pixel-art gaming tee.', 'shirts', 25.00, 'img/pixel_tshirt.webp'),
-(2, 'Mini cartridge keyring', 'A keyring inspired by handheld game cartridges.', 'keyrings', 6.00, 'img/cartridge_keyring.png'),
-(3, 'Tetris poster', 'Poster inspired by the original Game Boy game.', 'posters', 13.00, 'img/tetris.jpg'),
-(4, 'Super Mario Land poster', 'Poster inspired by the handheld classic.', 'posters', 13.00, 'img/Super Mario Land.jpg'),
-(5, 'Metroid Fusion poster', 'Poster inspired by Game Boy Advance artwork.', 'posters', 15.00, 'img/Metroid Fusion.jpg');
+(1, 'Pixel-art T-shirt', 'A retro-inspired pixel-art gaming tee.', 'shirts', 24.99, 'img/mario_tshirt.jpg'),
+(2, 'Mini cartridge keyring', 'A keyring inspired by handheld game cartridges.', 'keyrings', 5.99, 'img/mini_keyring.png'),
+(3, 'Tetris poster', 'Poster inspired by the original Game Boy game.', 'posters', 12.99, 'img/tetris.jpg'),
+(4, 'Super Mario Land poster', 'Poster inspired by the handheld classic.', 'posters', 12.99, 'img/Super Mario Land.jpg'),
+(5, 'Metroid Fusion poster', 'Poster inspired by Game Boy Advance artwork.', 'posters', 14.99, 'img/Metroid Fusion.jpg');
 
 -- --------------------------------------------------------
 

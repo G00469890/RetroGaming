@@ -21,6 +21,7 @@
             <a href="consoles.php">Consoles</a>
             <a href="games.php">Games</a>
             <a href="account.php">Account</a>
+            <a href="merch.php">Merch</a>
         </nav>
     </header>
 

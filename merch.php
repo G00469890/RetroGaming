@@ -33,7 +33,7 @@ if (!isset($_SESSION['merch_token'])) {
             <a href="consoles.php">Consoles</a>
             <a href="games.php">Games</a>
             <a href="account.php">Account</a>
-            <a href="merch.php" aria-current="page">Merch</a>
+            <a href="merch.php">Merch</a>
         </nav>
     </header>
 

@@ -144,6 +144,10 @@ filterButtons.forEach(button => {
 
         const selectedCategory = button.dataset.filter;
 
+        const productColumns = document.querySelectorAll(
+            "#merch-products > [data-category]"
+        );
+
         productColumns.forEach(column => {
 
             const shouldShow = selectedCategory === "all" ||
@@ -166,5 +170,21 @@ filterButtons.forEach(button => {
         });
 
     });
-
 });
+
+function updateMerchList() {
+
+    fetch("get_merch.php")
+
+        .then(response => response.text())
+
+        .then(data => {
+
+            document.getElementById("merch-products")
+                .innerHTML = data;
+
+        });
+
+}
+
+updateMerchList();

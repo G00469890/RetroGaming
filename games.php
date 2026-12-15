@@ -12,7 +12,7 @@
 </head>
 
 <body>
-    <div id="game-list"></div>
+    
     <header>
         <a href="index.php">Gaming Capsule</a>
 
@@ -21,6 +21,7 @@
             <a href="consoles.php">Consoles</a>
             <a href="games.php">Games</a>
             <a href="account.php">Account</a>
+            <a href="merch.php">Merch</a>
         </nav>
     </header>
 
@@ -40,6 +41,6 @@
     <footer>
         <p>&copy; Gaming Capsule. All rights reserved.</p>
     </footer>
-    <script src="js/games.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
