@@ -12,7 +12,7 @@
 </head>
 
 <body>
-
+    <div id="game-list"></div>
     <header>
         <a href="index.php">Gaming Capsule</a>
 
@@ -40,8 +40,6 @@
     <footer>
         <p>&copy; Gaming Capsule. All rights reserved.</p>
     </footer>
-
     <script src="js/games.js"></script>
-
 </body>
 </html>

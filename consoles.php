@@ -21,6 +21,7 @@
     </header>
 
     <main>
+        <div id="console-cards"></div>
         <h1>Handheld Gaming History</h1>
 
         <p>
@@ -91,5 +92,6 @@
     <footer>
         <p>&copy; Gaming Capsule. All rights reserved.</p>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 </html>
