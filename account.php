@@ -14,10 +14,9 @@
 
         <nav aria-label="Main navigation">
             <a href="index.php">Home</a>
-            <a href="history.php">History</a>
             <a href="consoles.php">Consoles</a>
+            <a href="games.php">Games</a>
             <a href="account.php">Account</a>
-            <a href="cart.php">Cart</a>
         </nav>
     </header>
 

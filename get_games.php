@@ -4,6 +4,7 @@ require_once "db_connect.php";
 
 $sql = "SELECT games.title,
                games.release_year,
+               games.image_path,
                consoles.name AS console_name
         FROM games
         INNER JOIN consoles
@@ -12,35 +13,28 @@ $sql = "SELECT games.title,
 
 $result = $conn->query($sql);
 
-$currentConsole = "";
-
 while ($row = $result->fetch_assoc()) {
 
-    if ($currentConsole != $row["console_name"]) {
+    echo '<article class="game-card">';
 
-        if ($currentConsole != "") {
-            echo "</section>";
-        }
+    echo '<img src="' .
+        htmlspecialchars($row["image_path"] ?? "") .
+        '" alt="' .
+        htmlspecialchars($row["title"]) . '">';
 
-        $currentConsole = $row["console_name"];
+    echo '<h2>' .
+        htmlspecialchars($row["title"]) .
+        '</h2>';
 
-        echo '<section class="game-card">';
-        echo "<h2>";
-        echo htmlspecialchars($currentConsole);
-        echo "</h2>";
-    }
+    echo '<p>Console: ' .
+        htmlspecialchars($row["console_name"]) .
+        '</p>';
 
-    echo "<p>";
-    echo htmlspecialchars($row["title"]);
-    echo " - ";
-    echo htmlspecialchars($row["release_year"]);
-    echo "</p>";
-}
+    echo '<p>Released: ' .
+        htmlspecialchars($row["release_year"]) .
+        '</p>';
 
-if ($currentConsole != "") {
-    echo "</section>";
-} else {
-    echo "<p>No games found.</p>";
+    echo '</article>';
 }
 
 $conn->close();
