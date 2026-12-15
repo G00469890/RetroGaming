@@ -152,3 +152,46 @@ footer nav a:hover,
 footer nav a:focus-visible {
     text-decoration: underline;
 }
+/* Landing page */
+
+.landing-page {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.landing-page .masthead {
+    width: 100%;
+    max-width: 700px;
+    padding: 40px 24px;
+    text-align: center;
+}
+
+.view-button {
+    display: inline-block;
+    background-color: #26351d;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.masthead .view-button {
+    color: white;
+}
+
+.view-button:hover {
+    background-color: #40532e;
+}
+.game-card {
+    background-color: #202046;
+    border: 2px solid #a477d6;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.game-card h2 {
+    color: #e4c4ff;
+}

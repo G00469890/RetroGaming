@@ -148,15 +148,8 @@
         </section>
     </main>
 
-    <footer class="py-4 mt-4">
-        <ul class="nav justify-content-center pb-3 mb-3 border-bottom">
-            <li class="nav-item"><a href="index.php" class="nav-link px-2 text-muted">Home</a></li>
-            <li class="nav-item"><a href="history.php" class="nav-link px-2 text-muted">History</a></li>
-            <li class="nav-item"><a href="consoles.php" class="nav-link px-2 text-muted">Consoles</a></li>
-            <li class="nav-item"><a href="account.php" class="nav-link px-2 text-muted">Account</a></li>
-            <li class="nav-item"><a href="cart.html" class="nav-link px-2 text-muted">Cart</a></li>
-        </ul>
-        <p class="text-center text-muted mb-0">&copy; Retro Gaming. All rights reserved.</p>
+    <footer>
+        <p>&copy; Gaming Capsule. All rights reserved.</p>
     </footer>
 </body>
 </html>
