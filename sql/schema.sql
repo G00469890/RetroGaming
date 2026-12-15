@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1:3306
--- Generation Time: Dec 15, 2026 at 01:08 PM
+-- Generation Time: Dec 15, 2026 at 03:10 PM
 -- Server version: 8.4.7
 -- PHP Version: 8.3.28
 
@@ -63,6 +63,7 @@ CREATE TABLE IF NOT EXISTS `games` (
   `console_id` int NOT NULL,
   `title` varchar(100) COLLATE utf8mb4_general_ci NOT NULL,
   `release_year` int NOT NULL,
+  `image_path` varchar(255) COLLATE utf8mb4_general_ci DEFAULT NULL,
   PRIMARY KEY (`id`),
   KEY `console_id` (`console_id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
@@ -71,16 +72,45 @@ CREATE TABLE IF NOT EXISTS `games` (
 -- Dumping data for table `games`
 --
 
-INSERT INTO `games` (`id`, `console_id`, `title`, `release_year`) VALUES
-(1, 1, 'Tetris', 1989),
-(2, 1, 'Super Mario Land', 1989),
-(3, 2, 'Pokemon Crystal', 2000),
-(4, 3, 'Metroid Fusion', 2002),
-(5, 4, 'Mario Kart DS', 2005),
-(6, 5, 'Lumines', 2004),
-(7, 6, 'Mario Kart 7', 2011),
-(8, 7, 'Mario Kart 8 Deluxe', 2017),
-(9, 7, 'Super Mario Odyssey', 2017);
+INSERT INTO `games` (`id`, `console_id`, `title`, `release_year`, `image_path`) VALUES
+(1, 1, 'Tetris', 1989, 'img/tetris.jpg'),
+(2, 1, 'Super Mario Land', 1989, 'img/Super Mario Land.jpg'),
+(3, 2, 'Pokemon Crystal', 2000, 'img/Pokémon Crystal.jpg'),
+(4, 3, 'Metroid Fusion', 2002, 'img/Metroid Fusion.jpg'),
+(5, 4, 'Mario Kart DS', 2005, 'img/Mario Kart DS.jpg'),
+(6, 5, 'Lumines', 2004, 'img/Lumines.jpg'),
+(7, 6, 'Mario Kart 7', 2011, 'img/Mario Kart 7.jpg'),
+(8, 7, 'Mario Kart 8 Deluxe', 2017, 'img/Mario Kart 8 Deluxe.jpg'),
+(9, 7, 'Super Mario Odyssey', 2017, 'img/Super Mario Odyssey.jpg');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `products`
+--
+
+DROP TABLE IF EXISTS `products`;
+CREATE TABLE IF NOT EXISTS `products` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `name` varchar(100) COLLATE utf8mb4_general_ci NOT NULL,
+  `description` text COLLATE utf8mb4_general_ci NOT NULL,
+  `category` varchar(30) COLLATE utf8mb4_general_ci NOT NULL,
+  `price` decimal(8,2) NOT NULL,
+  `image_path` varchar(255) COLLATE utf8mb4_general_ci DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `name` (`name`)
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `products`
+--
+
+INSERT INTO `products` (`id`, `name`, `description`, `category`, `price`, `image_path`) VALUES
+(1, 'Pixel-art T-shirt', 'A retro-inspired pixel-art gaming tee.', 'shirts', 25.00, 'img/pixel_tshirt.webp'),
+(2, 'Mini cartridge keyring', 'A keyring inspired by handheld game cartridges.', 'keyrings', 6.00, 'img/cartridge_keyring.png'),
+(3, 'Tetris poster', 'Poster inspired by the original Game Boy game.', 'posters', 13.00, 'img/tetris.jpg'),
+(4, 'Super Mario Land poster', 'Poster inspired by the handheld classic.', 'posters', 13.00, 'img/Super Mario Land.jpg'),
+(5, 'Metroid Fusion poster', 'Poster inspired by Game Boy Advance artwork.', 'posters', 15.00, 'img/Metroid Fusion.jpg');
 
 -- --------------------------------------------------------
 
