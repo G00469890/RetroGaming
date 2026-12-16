@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>History | Gaming Capsule</title>
+    <title>Catalogue</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
@@ -14,8 +14,7 @@
 
         <nav aria-label="Main navigation">
             <a href="index.php">Home</a>
-            <a href="consoles.php">Consoles</a>
-            <a href="games.php">Games</a>
+            <a href="consoles.php">Catalogue</a>
             <a href="account.php">Account</a>
             <a href="merch.php">Merch</a>
         </nav>
@@ -29,6 +28,16 @@
     </main>
 
     <footer>
+
+        <a href="index.php">Quick Links</a>
+
+        <nav aria-label="Main navigation">
+            <a href="index.php">Home</a>
+            <a href="consoles.php">Catalogue</a>
+            <a href="account.php">Account</a>
+            <a href="merch.php">Merch</a>
+        </nav>
+
         <p>&copy; Gaming Capsule. All rights reserved.</p>
     </footer>
     <script src="js/script.js"></script>
