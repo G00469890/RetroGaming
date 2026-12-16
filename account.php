@@ -22,7 +22,7 @@
     </header>
 
     <main>
-        <h1>Your Gaming Capsule Account</h1>
+        <h1>Gaming Capsule Account</h1>
         <p>Sign in or create an account to keep your favourite consoles in one place.</p>
 
         <nav aria-label="Account options">
